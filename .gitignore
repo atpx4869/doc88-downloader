@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.html
+*.js
+downloads/
+*.pdf
+research_search.py
+test_api.py
+test_suggest.py
+fetch_*.py
+search_result.html
+api_result.html
+commonjs.js
+search.js
+viewer.js
